@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ToDo App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>할 일 목록</h1>
+        <div class="todo-input-section">
+            <div class="datetime-section">
+                <div class="date-picker-wrapper">
+                    <label>날짜 선택:</label>
+                    <input type="text" id="date-display" readonly placeholder="날짜를 선택하세요">
+                    <div id="calendar" class="calendar hidden"></div>
+                </div>
+                <div class="time-picker-wrapper">
+                    <label>시간 선택:</label>
+                    <input type="text" id="time-display" readonly placeholder="시간을 선택하세요">
+                    <div id="time-picker" class="time-picker hidden"></div>
+                </div>
+            </div>
+            <textarea 
+                id="todo-input" 
+                placeholder="할 일을 입력하세요...&#10;여러 줄로 입력하면 한번에 여러 개를 추가할 수 있습니다.&#10;(각 줄이 하나의 할 일로 추가됩니다)"
+                rows="4"
+            ></textarea>
+            <button id="add-todo-btn">추가</button>
+        </div>
+        <div class="filter-section">
+            <button id="filter-all-btn" class="filter-btn active">전체</button>
+            <button id="filter-active-btn" class="filter-btn">진행중</button>
+            <button id="filter-completed-btn" class="filter-btn">완료</button>
+        </div>
+        <ul id="todo-list"></ul>
+        <div class="todo-stats">
+            <span id="todo-count">0개의 할 일</span>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
+
